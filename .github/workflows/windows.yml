@@ -1,7 +1,7 @@
 name: Build Windows
+# Manual-only per owner decision 2026-12-25; test jobs retained.
 on:
-  push:
-  pull_request:
+  workflow_dispatch:
 jobs:
   build:
     runs-on: windows-latest
